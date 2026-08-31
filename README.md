@@ -5,7 +5,7 @@ DVA-Agent is a training-free agent framework for four-class multimodal misinform
 ## Installation
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/zj-stu/DVA-Agent.git
 cd DVA-Agent
 pip install -r requirements.txt
 ```
