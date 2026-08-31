@@ -28,22 +28,9 @@ export OUTPUT_ROOT="$PWD/outputs/mmfakebench_val"
 bash scripts/run_mmfakebench_val_4gpu.sh
 ```
 
-The final predictions and metrics are written to:
 
-```text
-outputs/mmfakebench_val/merged/results_records.jsonl
-outputs/mmfakebench_val/merged/metrics.json
-```
 
-The verified 1,000-sample result is:
 
-| Metric | Result |
-|---|---:|
-| Accuracy | 66.30% |
-| Macro Precision | 67.38% |
-| Macro Recall | 68.25% |
-| Macro F1 | 65.19% |
-| Invalid predictions | 0 |
 
 ## Google Search
 
